@@ -5782,5 +5782,15 @@
  "https://1263469901.rsc.cdn77.org/images/2025/12/22/upload_15862725734425945581.jpg": "clean",
  "https://1263469901.rsc.cdn77.org/images/2024/06/17/upload_8080104774923995434.jpg": "clean",
  "https://1263469901.rsc.cdn77.org/images/2026/06/09/upload_4444394560500117421.jpg": "clean",
- "https://1263469901.rsc.cdn77.org/images/2025/02/24/upload_16580398148605891396.jpg": "violent"
+ "https://1263469901.rsc.cdn77.org/images/2025/02/24/upload_16580398148605891396.jpg": "violent",
+ "https://1263469901.rsc.cdn77.org/images/2026/12/17/upload_6674349217650880388.jpg": "violent",
+ "size:https://1263469901.rsc.cdn77.org/images/2026/12/17/upload_6674349217650880388.jpg": [
+  1200,
+  630
+ ],
+ "https://1263469901.rsc.cdn77.org/images/2026/12/16/upload_4507749692482913979.jpg": "clean",
+ "size:https://1263469901.rsc.cdn77.org/images/2026/12/16/upload_4507749692482913979.jpg": [
+  3840,
+  2160
+ ]
 }
